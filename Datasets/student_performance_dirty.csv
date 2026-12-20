@@ -1,0 +1,304 @@
+Student_ID,Age,Attendance,Study_Hours_Per_Day,Internal_Marks,Gender,Department,Result
+S001,,82.0,6.3,50.0,Female,IT,Pass
+S002,19.0,64.5,1.0,30.1,Male,IT,At Risk
+S003,18.0,87.8,4.9,50.0,Male,IT,Pass
+S004,20.0,90.2,3.0,39.0,male,ECE,Pass
+S005,21.0,52.6,3.4,33.2,Male,IT,At Risk
+S006,19.0,165.0,1.8,39.1,Male,CSE,Pass
+S007,18.0,79.7,3.0,46.8,Female, cse ,Pass
+S008,18.0,73.9,5.6,49.8,Female,CSE,Pass
+S009,22.0,77.8,4.4,32.8,Female,ECE,Pass
+S010,,66.9,6.3,50.0,Male,CSE,Pass
+S011,19.0,89.4,5.4,41.8,Male,CSE,Pass
+S012,20.0,88.1,4.2,47.6,Male,IT,Pass
+S013,20.0,78.9,6.3,-8.0,Male,CSE,Pass
+S014,20.0,92.7,4.2,49.9,Female,CSE,Pass
+S015,19.0,84.1,4.8,41.1,Female,CSE,Pass
+S016,18.0,66.8,3.0,30.3,Female,ECE,Pass
+S017,21.0,82.8,3.6,48.6,male,CSE,Pass
+S018,20.0,65.5,2.4,39.2,Male,CSE,Pass
+S019,20.0,89.4,5.1,44.0,Male,CSE,Pass
+S020,19.0,77.4,1.6,48.0,male,IT,At Risk
+S021,24.0,75.6,4.8,41.9,Male,MECH,Pass
+S022,22.0,69.1,3.2,40.3,Male,ECE,Pass
+S023,20.0,93.9,5.4,50.0,Female,EEE,Pass
+S024,19.0,76.0,4.7,40.6,Male,IT,Pass
+S025,23.0,72.4,6.4,50.0,Male,MECH,Pass
+S026,24.0,73.4,4.7,40.7,Male,EEE,Pass
+S027,18.0,84.9,1.0,34.8,Male,IT,Pass
+S028,24.0,82.8,3.4,50.0,Female,MECH,Pass
+S029,22.0,83.4,1.6,31.6,Male,IT,Pass
+S030,18.0,83.6,2.7,24.6,Female,ECE,Pass
+S031,23.0,100.0,5.9,50.0,Male, cse ,Pass
+S032,,72.7,4.5,50.0,Female,CSE,Pass
+S033,18.0,71.3,2.4,35.7,Female,ECE,Pass
+S034,18.0,67.4,1.9,23.1,Male,ECE,Pass
+S035,21.0,86.0,3.6,41.8,Female,ECE,Pass
+S036,22.0,92.7,1.6,38.4,Female,ECE,Pass
+S037,20.0,76.5,2.4,38.3,Male,ECE,Pass
+S038,18.0,67.1,4.0,33.9,Female,IT,Pass
+S039,19.0,67.3,5.3,49.0,Male,CSE,Pass
+S040,23.0,86.5,4.5,50.0,Female,CSE,Pass
+S041,24.0,87.7,0.2,25.8,Female,IT,Pass
+S042,23.0,85.1,4.0,49.8,Male,IT,Pass
+S043,18.0,69.3,3.6,50.0,Female,MECH,Pass
+S044,23.0,81.0,4.2,45.8,Female,IT,Pass
+S045,22.0,,6.1,46.6,Male,IT,Pass
+S046,21.0,80.8,0.2,34.0,Male,CSE,Pass
+S047,,89.3,2.6,46.5,Female,ECE,Pass
+S048,24.0,80.9,4.4,33.1,Male,CSE,At Risk
+S049,21.0,86.8,1.0,39.1,Male,EEE,Pass
+S050,18.0,78.9,5.9,45.5,Male,MECH,At Risk
+S051,19.0,81.8,4.1,,Female,CSE,Pass
+S052,20.0,86.2,4.9,45.9,Male,ECE,Pass
+S053,18.0,59.1,2.6,48.5,Male, cse ,Pass
+S054,20.0,73.8,4.8,37.1,Male,CSE,Pass
+S055,21.0,71.9,5.2,49.6,Female,CSE,Pass
+S056,24.0,69.7,3.9,44.1,Male,CSE,Pass
+S057,18.0,74.4,3.9,36.6,Male,MECH,Pass
+S058,22.0,97.4,3.9,48.2,Female,ECE,Pass
+S059,24.0,66.7,2.1,45.6,Male,IT,Pass
+S060,23.0,90.6,3.3,41.9,Male,EEE,Pass
+S061,24.0,56.1,3.3,26.1,Female,CSE,Pass
+S062,19.0,73.6,4.1,43.0,Male,CSE,Pass
+S063,23.0,80.1,5.1,40.3,Female,IT,Pass
+S064,,85.6,1.8,37.4,Male,CSE,Pass
+S065,20.0,,3.3,43.1,Male,MECH,Pass
+S066,21.0,,5.9,38.0,Male,CSE,Pass
+S067,21.0,73.5,2.3,27.5,Female,EEE,At Risk
+S068,21.0,72.0,2.2,41.6,Male,IT,Pass
+S069,20.0,89.2,3.8,41.6,Female,CSE,Pass
+S070,24.0,75.5,4.9,27.3,Male,CSE,Pass
+S071,24.0,,3.5,45.0,Male,MECH,Pass
+S072,20.0,63.3,5.6,46.8,,CSE,Pass
+S073,23.0,66.0,4.9,38.6,Female,ECE,Pass
+S074,20.0,84.5,4.8,37.6,Female,ECE,Pass
+S075,23.0,,4.4,50.0,Male,CSE,Pass
+S076,22.0,87.0,7.2,50.0,Female,IT,Pass
+S077,21.0,72.4,3.2,50.0,Female,IT,Pass
+S078,18.0,80.1,0.3,38.1,Female,CSE,Pass
+S079,22.0,,6.1,50.0,Female,IT,Pass
+S080,20.0,74.0,2.8,38.8,Female,CSE,Pass
+S081,19.0,83.9,3.7,49.6,Female,CSE,Pass
+S082,19.0,69.4,5.6,50.0,Female,ECE,Pass
+S083,24.0,73.3,0.9,44.2,Male,MECH,Pass
+S084,18.0,73.0,1.5,33.1,Female,CSE,Pass
+S085,23.0,,0.9,30.4,Male,CSE,At Risk
+S086,24.0,84.3,2.2,37.2,Male,ECE,Pass
+S087,18.0,71.9,4.2,48.6,Male,IT,Pass
+S088,22.0,78.2,4.3,50.0,Female,CSE,Pass
+S089,22.0,84.2,3.9,41.4,Female,CSE,Pass
+S090,20.0,83.8,1.2,35.1,Male,IT,Pass
+S091,22.0,86.7,0.2,38.3,Male,CSE,Pass
+S092,20.0,76.7,3.6,40.7,Male,CSE,Pass
+S093,21.0,72.5,2.7,46.3,Female,CSE,Pass
+S094,21.0,77.0,4.2,28.3,Female,ECE,Pass
+S095,23.0,56.1,4.6,35.4,Female, cse ,Pass
+S096,22.0,59.2,3.7,34.1,Female,IT,Pass
+S097,20.0,60.8,4.7,26.0,Male,EEE,Pass
+S098,24.0,65.0,3.9,34.2,Female,EEE,Pass
+S099,23.0,83.2,4.3,39.0,Female,MECH,Pass
+S100,24.0,66.2,2.4,,Male,ECE,Pass
+S101,23.0,73.1,3.2,48.7,Male,ECE,Pass
+S102,20.0,94.9,3.8,44.5,Female,MECH,Pass
+S103,23.0,73.4,4.8,37.5,Female,CSE,Pass
+S104,20.0,,2.9,42.3,Male,IT,Pass
+S105,19.0,,4.3,49.6,Male,IT,Pass
+S106,21.0,75.3,3.1,34.1,Male,CSE,Pass
+S107,,65.6,3.3,33.4,Male,ECE,Pass
+S108,21.0,73.6,4.8,48.7,Male,CSE,Pass
+S109,20.0,88.9,0.3,35.2,Female,CSE,Pass
+S110,21.0,55.5,1.4,38.0,Female,ECE,Pass
+S111,20.0,83.6,1.1,37.7,Male,CSE,At Risk
+S112,22.0,81.1,0.2,40.0,Female,IT,Pass
+S113,20.0,70.3,2.4,31.2,Female,MECH,At Risk
+S114,21.0,59.2,4.7,41.8,Female,IT,At Risk
+S115,20.0,78.9,3.0,40.0,Male,CSE,Pass
+S116,20.0,71.1,3.8,33.4,Female,CSE,Pass
+S117,24.0,81.0,5.2,36.2,Female,CSE,Pass
+S118,20.0,78.3,5.6,50.0,Female,CSE,Pass
+S119,18.0,98.8,3.4,43.5,Female,MECH,Pass
+S120,20.0,74.9,5.7,39.9,Male,ECE,Pass
+S121,21.0,64.7,3.6,,Female,CSE,Pass
+S122,18.0,80.3,2.2,,Male,IT,Pass
+S123,20.0,80.9,2.5,24.7,Female,CSE,Pass
+S124,19.0,95.7,1.1,29.5,Male,CSE,Pass
+S125,,88.9,2.1,34.5,Male,CSE,At Risk
+S126,23.0,82.6,2.9,50.0,Male,EEE,Pass
+S127,24.0,97.0,4.8,50.0,Male,IT,Pass
+S128,20.0,62.5,6.3,,Female,CSE,Pass
+S129,24.0,69.7,1.3,27.7,,MECH,At Risk
+S130,19.0,66.0,4.1,33.9,Male,IT,Pass
+S131,23.0,72.9,1.8,40.7,Male,IT,Pass
+S132,21.0,60.1,4.3,41.4,Male,CSE,Pass
+S133,23.0,86.3,3.3,47.3,,CSE,Pass
+S134,23.0,75.1,0.6,33.6,Male,IT,Pass
+S135,21.0,58.9,5.0,44.5,Male,CSE,Pass
+S136,19.0,64.8,2.5,38.8,Male,EEE,Pass
+S137,21.0,82.1,2.6,46.6,Female,IT,Pass
+S138,23.0,88.9,1.8,45.9,Female,CSE,Pass
+S139,24.0,100.0,2.5,32.5,Female,IT,Pass
+S140,24.0,100.0,4.2,32.3,Female,MECH,Pass
+S141,19.0,83.4,3.2,49.7,Female,IT,Pass
+S142,22.0,,4.0,49.7,Female,ECE,Pass
+S143,18.0,,4.1,31.7,Female,IT,Pass
+S144,22.0,81.5,5.6,35.1,Female,ECE,Pass
+S145,24.0,67.4,3.0,39.9,Male,IT,Pass
+S146,18.0,72.6,1.1,42.3,Male,IT,Pass
+S147,22.0,70.0,5.2,50.0,Male,IT,Pass
+S148,24.0,76.2,3.0,,Female,CSE,Pass
+S149,23.0,91.9,5.3,46.6,Female,CSE,Pass
+S150,20.0,80.0,4.1,38.0,Male,CSE,Pass
+S151,18.0,75.9,3.3,41.6,Female,ECE,Pass
+S152,24.0,64.5,4.1,39.3,Male,ECE,Pass
+S153,24.0,56.2,6.6,38.9,Female,ECE,Pass
+S154,22.0,71.7,6.8,50.0,Female,CSE,Pass
+S155,24.0,77.3,3.6,50.0,Male,IT,Pass
+S156,18.0,100.0,3.8,50.0,Female,MECH,Pass
+S157,22.0,79.7,5.2,40.4,Female,CSE,Pass
+S158,,90.8,2.1,47.5,Male,IT,Pass
+S159,24.0,71.5,4.0,47.0,Female,EEE,Pass
+S160,22.0,62.6,3.5,42.7,Male,ECE,Pass
+S161,24.0,65.5,4.0,50.0,Female,CSE,Pass
+S162,21.0,68.6,2.2,42.0,Female,IT,Pass
+S163,18.0,100.0,1.0,,Male,MECH,Pass
+S164,18.0,67.3,0.2,37.1,Female, cse ,Pass
+S165,20.0,88.9,1.7,42.5,Male,MECH,Pass
+S166,23.0,66.3,2.8,26.1,Male,MECH,At Risk
+S167,19.0,90.1,3.0,44.1,Male,CSE,Pass
+S168,,83.0,6.6,46.9,Female,EEE,Pass
+S169,19.0,76.0,5.3,,Male,ECE,Pass
+S170,,77.5,2.0,50.0,Male,MECH,Pass
+S171,19.0,69.5,4.1,50.0,Male,CSE,Pass
+S172,21.0,83.8,2.8,50.0,Female,ECE,Pass
+S173,21.0,72.1,3.0,42.1,Male,IT,Pass
+S174,18.0,62.1,3.8,49.7,Female,CSE,Pass
+S175,21.0,,4.5,41.9,,IT,Pass
+S176,23.0,80.2,3.0,43.0,Female,CSE,Pass
+S177,24.0,98.5,5.2,42.6,Male,MECH,Pass
+S178,20.0,80.1,1.7,41.2,Male,IT,Pass
+S179,24.0,76.5,3.5,42.6,Female,CSE,Pass
+S180,24.0,81.7,7.7,44.0,Male,IT,Pass
+S181,24.0,95.0,3.9,46.0,Male,CSE,Pass
+S182,20.0,80.9,5.8,47.9,Female,EEE,Pass
+S183,23.0,72.7,3.6,50.0,Female,EEE,Pass
+S184,21.0,92.4,4.4,50.0,Male,IT,Pass
+S185,18.0,83.6,3.4,43.3,Female,CSE,Pass
+S186,19.0,98.0,3.2,47.1,Female,CSE,Pass
+S187,,80.4,2.3,,Male,EEE,Pass
+S188,19.0,62.1,4.2,39.8,Female,ECE,At Risk
+S189,21.0,60.2,2.1,28.4,Male,ECE,Pass
+S190,23.0,99.5,4.6,47.8,Female,CSE,Pass
+S191,19.0,100.0,5.2,45.3,Male,CSE,Pass
+S192,21.0,,4.1,34.7,Female,IT,Pass
+S193,19.0,73.0,3.0,44.0,Male,CSE,Pass
+S194,21.0,97.0,4.2,50.0,Male,CSE,Pass
+S195,19.0,63.6,3.0,26.2,Female,MECH,At Risk
+S196,24.0,66.4,5.0,43.1,Female,CSE,Pass
+S197,18.0,86.4,0.6,43.9,Male,IT,Pass
+S198,24.0,72.9,3.0,47.6,Male,CSE,Pass
+S199,23.0,77.9,0.3,42.0,Male,IT,Pass
+S200,23.0,75.9,1.1,36.6,Female,IT,Pass
+S201,23.0,82.4,5.7,,Male,IT,Pass
+S202,19.0,96.3,4.9,41.6,Male,CSE,Pass
+S203,24.0,,2.3,42.3,Female,ECE,Pass
+S204,22.0,86.4,1.1,40.8,Female,IT,Pass
+S205,24.0,51.3,0.2,38.7,Female,CSE,At Risk
+S206,24.0,77.4,2.6,47.9,Male,CSE,Pass
+S207,22.0,67.0,7.4,48.8,Female,CSE,Pass
+S208,20.0,62.2,4.2,32.5,Female,MECH,At Risk
+S209,,66.6,2.6,36.0,Male,EEE,Pass
+S210,18.0,73.7,4.2,45.0,Female,EEE,Pass
+S211,20.0,89.9,1.0,37.2,Male,IT,Pass
+S212,23.0,60.8,3.0,34.1,Male,ECE,At Risk
+S213,21.0,,3.7,44.7,Male,ECE,Pass
+S214,21.0,71.7,3.4,37.4,Male,ECE,Pass
+S215,,73.7,4.8,40.3,Male,EEE,Pass
+S216,21.0,91.0,4.1,48.3,Male,CSE,Pass
+S217,22.0,,4.6,43.5,Male,IT,Pass
+S218,24.0,95.4,2.4,44.6,Female,IT,Pass
+S219,23.0,76.0,4.9,47.4,Female,CSE,Pass
+S220,22.0,69.0,6.1,39.1,Male,ECE,Pass
+S221,24.0,75.1,1.9,34.8,Female,CSE,Pass
+S222,20.0,81.2,2.1,49.7,Male,MECH,Pass
+S223,24.0,80.3,5.6,,Male,MECH,Pass
+S224,,63.9,3.2,24.4,Male, cse ,At Risk
+S225,18.0,79.2,5.7,35.0,Female,CSE,Pass
+S226,20.0,81.0,2.8,41.5,Female,CSE,Pass
+S227,18.0,100.0,5.8,50.0,Female,CSE,Pass
+S228,18.0,100.0,3.7,46.1,Male,CSE,Pass
+S229,24.0,66.9,3.9,49.9,Male,CSE,Pass
+S230,23.0,74.3,6.0,29.1,Male,CSE,At Risk
+S231,19.0,59.0,2.9,40.4,Male,MECH,At Risk
+S232,23.0,70.3,2.0,48.4,Male,CSE,Pass
+S233,18.0,82.1,2.8,33.6,Male,CSE,Pass
+S234,19.0,93.7,4.2,44.3,Female,IT,Pass
+S235,22.0,,1.0,29.5,Male,ECE,At Risk
+S236,20.0,69.5,4.5,37.1,Female,IT,Pass
+S237,23.0,50.1,2.6,33.1,Male,EEE,At Risk
+S238,24.0,75.9,5.3,50.0,Male,IT,Pass
+S239,18.0,64.2,0.2,44.9,Female,EEE,Pass
+S240,18.0,71.1,2.2,35.8,Male,ECE,Pass
+S241,24.0,66.6,0.8,,Female,EEE,Pass
+S242,21.0,76.8,2.2,39.3,Male,ECE,At Risk
+S243,21.0,55.1,3.9,50.0,Female,CSE,At Risk
+S244,21.0,58.9,3.2,37.7,Female,ECE,At Risk
+S245,21.0,,3.1,46.3,Male,CSE,Pass
+S246,22.0,61.3,3.2,41.4,Female,IT,Pass
+S247,22.0,63.7,3.8,50.0,Male,CSE,Pass
+S248,19.0,100.0,1.9,48.5,Male,CSE,Pass
+S249,22.0,100.0,4.6,44.2,Female,CSE,Pass
+S250,22.0,62.8,4.6,49.0,Female,IT,Pass
+S251,18.0,73.2,4.1,40.5,Female,CSE,Pass
+S252,20.0,82.4,4.4,41.9,Female,EEE,Pass
+S253,23.0,100.0,4.0,50.0,Female,IT,Pass
+S254,22.0,65.2,6.8,48.2,Male,CSE,Pass
+S255,18.0,74.8,3.4,43.5,Female,IT,Pass
+S256,18.0,,3.0,43.2,Male,CSE,Pass
+S257,22.0,83.7,2.3,42.9,Female,CSE,Pass
+S258,21.0,73.1,1.8,40.6,Male,EEE,Pass
+S259,24.0,76.3,1.5,23.8,Male,MECH,At Risk
+S260,21.0,60.1,2.1,40.5,Female,CSE,At Risk
+S261,24.0,74.9,3.4,34.7,Male,ECE,Pass
+S262,19.0,74.5,4.0,33.0,Female,CSE,Pass
+S263,21.0,81.0,3.6,42.8,Female,ECE,Pass
+S264,18.0,70.8,2.3,38.8,Male,EEE,At Risk
+S265,22.0,84.1,4.9,42.1,Male,EEE,Pass
+S266,19.0,91.2,4.7,50.0,Female,EEE,Pass
+S267,21.0,80.0,3.2,32.8,Female,CSE,Pass
+S268,20.0,,2.5,37.9,Female,EEE,Pass
+S269,19.0,78.7,4.4,40.6,Female,EEE,Pass
+S270,18.0,78.0,3.8,42.8,Female,EEE,Pass
+S271,21.0,68.6,1.2,37.1,,CSE,At Risk
+S272,24.0,82.1,3.4,35.9,Male,ECE,At Risk
+S273,19.0,76.7,3.9,48.3,Female,ECE,Pass
+S274,20.0,100.0,2.1,43.4,,CSE,Pass
+S275,19.0,98.5,3.8,33.6,,CSE,Pass
+S276,23.0,83.0,1.2,24.0,Male,ECE,At Risk
+S277,20.0,68.1,5.6,45.7,male,IT,Pass
+S278,24.0,63.5,5.5,43.1,Male,CSE,Pass
+S279,19.0,93.5,3.1,43.5,Male,IT,Pass
+S280,18.0,81.4,4.1,44.3,Female,ECE,Pass
+S281,22.0,84.2,0.2,37.2,Male,IT,At Risk
+S282,22.0,55.3,1.6,40.6,Female,ECE,Pass
+S283,24.0,90.1,3.0,35.7,Male,ECE,Pass
+S284,24.0,83.9,1.8,31.2,Female,EEE,Pass
+S285,24.0,63.6,4.6,34.9,Male,MECH,Pass
+S286,22.0,71.9,6.7,50.0,Female,ECE,Pass
+S287,20.0,81.4,1.6,47.3,Female,ECE,Pass
+S288,21.0,78.7,2.2,36.3,Female,EEE,Pass
+S289,18.0,74.2,3.9,25.1,Female,IT,Pass
+S290,21.0,,6.1,36.5,Female,CSE,Pass
+S291,,74.7,1.5,31.3,, cse ,Pass
+S292,18.0,80.0,3.9,39.8,Female, cse ,Pass
+S293,19.0,97.1,6.4,50.0,,MECH,Pass
+S294,21.0,44.6,0.9,30.4,Male,ECE,At Risk
+S295,20.0,74.9,1.5,34.8,Male,ECE,Pass
+S296,24.0,80.3,2.8,48.6,Male,MECH,Pass
+S297,21.0,81.8,2.7,36.4,Female,ECE,Pass
+S298,24.0,73.2,4.8,38.7,Female,CSE,Pass
+S299,22.0,55.2,3.9,42.6,Female,CSE,Pass
+S300,18.0,82.3,0.7,25.6,Female,CSE,At Risk
+S011,19.0,89.4,5.4,41.8,Male,CSE,Pass
+S026,24.0,73.4,4.7,40.7,Male,EEE,Pass
+S041,24.0,87.7,0.2,25.8,Female,IT,Pass
